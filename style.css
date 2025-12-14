@@ -1,0 +1,354 @@
+header {
+    background: url('img/headerbg.jpg') 55% 50%/cover;;
+    height: 100vh;
+    text-align: center;
+    position: relative;
+}
+nav {padding: 4vh 3.3vw;}
+menu { padding: 15px 0 0 0}
+menu li a {
+    font-size: 0.9em;
+    letter-spacing: 1px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #fff;
+    font-family: 'Avenir Next Rounded Std', sans-serif;
+}
+#title {
+    position: absolute;
+    width: 100%;
+    bottom: 15vh;
+}
+h1, h5 {
+    text-transform: uppercase;
+    color: #ffffff;
+    font-family: "Myriad Pro", sans-serif;
+}
+h1 span {color: rgb(162, 202, 40);}
+h5 span {color: rgb(240, 96, 76);}
+
+.bg-green {
+    background-color: rgb(161, 201, 39);}
+
+#bg-green-text {
+    color: white;
+    padding: 15px 20px 80px 10px;
+}
+#bg-green-text h3 {
+    font-size: 24px;
+    font-family: "Open Sans", sans-serif;
+    padding: 20px 0;
+}
+#bg-green-text p {
+    font-size: 14px;
+    font-family: "Proxima Nova", sans-serif;
+    line-height: 20px;
+}
+#bg-green-text i {
+    font-size: 45px;
+}
+#bg-green-text a {
+    font-size: 14px;
+    line-height: 32px;
+    font-family: "Proxima Nova", sans-serif;
+}
+.container1 {height: 100%;}
+    .row-start {
+    background-color: white;
+    width: 100%;
+    padding: 50px 50px;
+    text-align: center;
+}
+    .row-start i {
+        font-size: 20px;
+        color: rgb(227, 233, 233);
+    }
+    .row-text-h2 {
+    font-size: 14px;
+    letter-spacing: 1px;
+    line-height: 22px;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    padding-bottom: 17px;
+    color: #fd634e;
+    }
+    .row-text-h3 {
+    font-size: 35px;
+    line-height: 30px;
+    text-transform: uppercase;
+    color: #a2ca28;
+    font-family: "Open Sans", sans-serif;
+    text-align: center;
+    padding-bottom: 15px;
+    }
+    .row-text-p {
+    font-size: 14px;
+    line-height: 26px;
+    color: #656e74;
+    font-family: "Open Sans", sans-serif;
+    text-align: center;
+    padding-top: 15px;
+    }
+    .row-last-text {
+        font-family: "Open Sans", sans-serif;
+        line-height: 26px;
+        color: #a2ca28;
+        text-decoration: underline;
+        text-align: center;
+    }
+        .row-end img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .container-ord {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .bg-red {
+        background-color: rgb(253, 99, 77);
+        height: 100%;
+        width: 100%;
+    }
+    .row-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .row-start {background-color: white;}
+    .green-row-end {
+        background-color:rgb(162, 202, 40);
+        padding: 80px;
+    }
+    .green-row-end h3 {
+    font-size: 40px;
+    line-height: 30px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-family: "Open Sans", sans-serif    ;
+    }
+    .green-row-end p {
+    font-size: 13px;
+    line-height: 21px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    padding-top: 35px;
+    }
+    .row-end-2 h2 {
+        font-size: 14px;
+        letter-spacing: 1px;
+        line-height: 22px;
+        text-transform: uppercase;
+        color: #fd634e;
+        font-family: "Montserrat", sans-serif;
+    }
+    .row-end-2 h3 {
+        font-size: 35px;
+        line-height: 30px;
+        text-transform: uppercase;
+        color: #a2ca28;
+        font-family: "Open Sans", sans-serif;
+        padding-top: 15px;
+    }
+    .row-end-2 p {
+        font-size: 14px;
+        line-height: 26px;
+        color: #656e74;
+        font-family: "Open Sans", sans-serif;
+        padding-top: 42px;
+    }
+    .container5-white {
+        background-color: white; 
+        text-align: left;
+        padding: 57px 41px;
+    }
+    .container5-green {
+        background-color: #a2ca28;
+        text-align: left;
+        padding: 57px 41px;
+    }
+    .container5-green p {
+        font-size: 14px;
+        line-height: 26px;
+        color: #ffffff;
+        font-family: "Open Sans", sans-serif;
+        padding-top: 42px;
+    }
+    .container5-green h2 {
+        font-size: 17px;
+        letter-spacing: 2px;
+        line-height: 22px;
+        text-transform: uppercase;
+        color: #ffffff;
+        font-family: "Montserrat", sans-serif;
+    }
+    .container5-green h3 {
+        font-size: 35px;
+        line-height: 30px;
+        text-transform: uppercase;
+        color: #ffffff;
+        font-family: "Open Sans", sans-serif;
+        padding-top: 5px;
+    }
+    #final {
+        text-align: center;
+    }
+    .footer-bg {
+        background: url('img/end-bg.jpg') 80% 20%/cover;;
+        height: 80vh;
+        text-align: center;
+        padding-top: 200px;
+    }
+    .footer-bg h1 {
+        font-size: 45px;
+        line-height: 40px;
+        color: #fff;
+        font-weight: 400;
+        font-family: "Open Sans", sans-serif;
+        padding-bottom: 40px;
+    }
+    .footer-bg p {
+        font-size: 16px;
+        letter-spacing: 0px;
+        line-height: 23px;
+        color: #ffffff;
+        font-weight: 400;
+        font-family: "Open Sans", sans-serif;
+        text-align: center;
+    }
+    .footer-contact-bg {
+        background-color: rgb(12, 17, 25);
+        height: 100%;
+        width: 100vw;
+        padding-top: 70px;
+    }
+    .type, .social-icons h2 {
+    font-size: 15px;
+    line-height: 12px;
+    color: #fff;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    padding-bottom: 32px;
+    }
+    .type p {
+        font-size: 14px;
+        line-height: 24px;
+        color: #8297a7;
+        font-weight: 400;
+        font-family: "Open Sans", sans-serif;
+        max-width: 400px;
+        padding-top: 32px;
+    }
+    .stay-in-touch-icons {
+        font-size: 50px;
+        padding-top: 30px;
+        color: blue;
+}
+    .last-form {text-align: center;}
+    #text {
+        height: 50px;
+        width: 180px;
+        border-radius: 3px;
+        border: none;
+    }
+    #mail {
+        height: 50px;
+        width: 180px;
+        border-radius: 3px;
+        border: none;
+    }
+    #submit {
+        width: 180px;
+        height: 50px;
+        border: none;
+        border-radius: 3px;
+        background-color: rgb(161, 201, 39);
+        color: white;
+        cursor: pointer;
+    }
+    
+
+
+
+
+
+
+@media only screen and (min-width: 768px) {
+    #logo {float: left;}
+    menu{
+        float: right;
+        display: flex;
+    }
+    menu li a {
+        padding-right: 66px;
+    }
+    .container {
+        display: flex;
+        justify-content: space-between;
+    }
+    .bg-green {padding: 112px 210px 0px 210px;}
+    .bg-red {padding: 0px 210px 0px 210px;}
+    .container1 {
+        display: flex;
+        height: 350px;
+    }
+    .container-ord, .container3, .container4, .container5 {
+    display: flex;
+    flex-direction: inherit;
+    height: 350px;
+    }
+    .stay-in-touch-icons {width: 300px;}
+    .row-start {background-color: white;}
+    .row-image {
+        width: 100%;
+        height: 100%;
+    }
+    .container5-green, .container5-white {
+        height: 350px;
+        height: 350px;
+    }
+    .footer-container {
+        display: flex;
+        gap: 60px;
+    }
+    .last-form {text-align: right;}
+    #title { 
+    width: initial;
+    left: 6.25vw;
+    }
+    #text {
+    height: 50px;
+    width: 200px;
+    border-radius: 3px;
+    border: none;
+    }
+    #mail {
+        height: 50px;
+        width: 340px;
+        border-radius: 3px;
+        border: none;
+    }
+    #submit {
+        width: 180px;
+        height: 50px;
+        border: none;
+        border-radius: 3px;
+        background-color: rgb(161, 201, 39);
+        color: white;
+        cursor: pointer;
+    }
+    #title h1,h5 {font-size: 28px;}
+    .footer-contact-bg {
+        padding: 200px;
+        width: 100%;
+    }
+    .footer-bg {padding: 250px;}
+    .container5-white {width: 66.66%;}
+    .container5-green {width: 33.33%;}
+    .red-row-start,.row-start {width: 33.33%;}
+    .red-row-end,.green-row-end, .row-end  {width: 66.66%;}
+    .red-row-img1 {width: 66.66%;}
+    .red-row-img2 {width: 33.33%;}
+}
